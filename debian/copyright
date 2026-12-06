@@ -4,11 +4,27 @@ Source: https://github.com/FakeShell/batman.git
 
 Files: *
 Copyright: 2026 Bardia Moshiri <fakeshell@bardia.tech>
-License: GPL-2.0-only
+License: GPL-2
 
 Files: debian/*
 Copyright: 2026 Bardia Moshiri <fakeshell@bardia.tech>
 License: BSD-3-clause
+
+License: GPL-2
+ This program is free software: you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation, version 2 of the License.
+ .
+ This program is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+ GNU General Public License for more details.
+ .
+ You should have received a copy of the GNU General Public License
+ along with this program. If not, see <https://www.gnu.org/licenses/>.
+ .
+ On Debian systems, the complete text of the GNU General Public
+ License version 2 can be found in "/usr/share/common-licenses/GPL-2".
 
 License: BSD-3-clause
  Redistribution and use in source and binary forms, with or without
